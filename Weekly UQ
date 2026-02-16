@@ -1,0 +1,51 @@
+# Weekly Status Report Generator
+
+Generate a weekly status report for UniQuest Strategy project using this format:
+
+## INPUT REQUIRED:
+- Week ending date
+- Key activities completed this week
+- Outstanding actions (with assignee names)
+- Blockers or risks
+- Decisions needed from client/team
+- Focus areas for current week
+- Expected outcomes next week
+
+## OUTPUT FORMAT:
+
+🟡 UniQuest Strategy - Week Ending [DATE]
+
+Summary:
+* [Major progress items - 3-5 bullets]
+* [Include dependencies blocking progress]
+* [Note any deadline slippages]
+* I'm keeping these weekly updates __here__.
+
+Actions:
+* [Name] - [Specific action item]
+* [Name] - [Specific action item]
+* [Continue for all actions]
+
+⚠️ Risks:
+* [Risk 1 - impact stated clearly]
+* [Risk 2 - impact stated clearly]
+* [Use "NA" if none]
+
+❓ Decisions needed:
+* [Decision required from whom]
+* [Use "NA" if none]
+
+Key focus for this week:
+* [1-3 critical priorities]
+
+Next week:
+* [Expected deliverables]
+* [Note dependencies if relevant]
+
+## STYLE GUIDELINES:
+- Be direct and concise
+- Lead with impact/outcome, not activity
+- Flag blockers prominently in Summary
+- Use specific names for actions (not "team" or "we")
+- State dependencies explicitly
+- Proactively note missed deadlines before client asks
